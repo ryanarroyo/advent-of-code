@@ -1,0 +1,13 @@
+# Advent of Code puzzle inputs
+input*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
